@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sound Mix — Player</title>
+  <link rel="stylesheet" href="player.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="left-controls">
+    </div>
+    <div class="logo">🎵 Sound Mix</div>
+  </header>
+
+  <!-- SEARCH PANEL (Down Arrow Opens) -->
+  <div id="searchArea">
+    <input type="text" id="searchInput" placeholder="Search songs or artists">
+    <button id="searchBtn">🔍</button>
+    <ul id="searchResults"></ul>
+  </div>
+
+  <main class="container">
+    <h2 id="artist-name"></h2>
+
+    <!-- Image / Video Box -->
+    <div class="media-box">
+      <img id="song-img">
+      <video id="video" controls style="display:none;"></video>
+    </div>
+
+    <div class="format-buttons">
+      <button id="mp3-btn">MP3</button>
+      <button id="mp4-btn">MP4</button>
+    </div>
+
+    <h3 id="song-title"></h3>
+
+    <div class="progress-row">
+      <span id="currentTime">00:00</span>
+      <input type="range" id="progress" value="0" min="0" max="100">
+      <span id="timeLeft">00:00</span>
+    </div>
+
+    <div class="controls">
+      <button id="prev">⏪</button>
+      <button id="playPause">▶</button>
+      <button id="next">⏩</button>
+      <button id="volumeBtn">🔊</button>
+    </div>
+
+    <audio id="audio"></audio>
+  </main>
+
+  <script src="player.js"></script>
+</body>
+</html>

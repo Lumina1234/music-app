@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound Mix — Music World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="logo">🎵 Sound Mix</div>
+
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Search artists...">
+      <button id="searchBtn">🔍</button>
+    </div>
+<button class="profile-btn" onclick="location.href='profile.html'">👤 Profile</button>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="container">
+
+    <!-- TAMIL -->
+    <section class="language">
+      <h2>Tamil</h2>
+      <div class="artist-row">
+        <div class="artist-card" onclick="openArtist('Anirudh')"><img src="artists/tamil1.jpg"><p>Anirudh</p></div>
+        <div class="artist-card" onclick="openArtist('Yuvan Shankar Raja')"><img src="artists/tamil3.jpg"><p>Yuvan Shankar Raja</p></div>
+        <div class="artist-card" onclick="openArtist('GV Prakash')"><img src="artists/tamil5.jpg"><p>GV Prakash</p></div>
+        <div class="artist-card" onclick="openArtist('Haricharan')"><img src="artists/tamil6.jpg"><p>Haricharan</p></div>
+        <div class="artist-card" onclick="openArtist('Ilaiyaraaja')"><img src="artists/tamil7.jpg"><p>Ilaiyaraaja</p></div>
+        <div class="artist-card" onclick="openArtist('Chinmayi')"><img src="artists/tamil10.jpg"><p>Chinmayi</p></div>
+      </div>
+    </section>
+
+    <!-- TELUGU -->
+    <section class="language">
+     <h2>Telugu</h2> 
+      <div class="artist-row">
+        <div class="artist-card" onclick="openArtist('Devi Sri Prasad')"><img src="artists/telugu1.jpg"><p>Devi Sri Prasad</p></div>
+        <div class="artist-card" onclick="openArtist('Thaman S')"><img src="artists/telugu2.jpg"><p>Thaman S</p></div>
+        <div class="artist-card" onclick="openArtist('Sid Sriram Telugu')"><img src="artists/telugu3.jpg"><p>Sid Sriram</p></div>
+        <div class="artist-card" onclick="openArtist('Anudeep Dev')"><img src="artists/telugu4.jpg"><p>Anudeep Dev</p></div>
+        <div class="artist-card" onclick="openArtist('Geetha Madhuri')"><img src="artists/telugu6.jpg"><p>Geetha Madhuri</p></div>
+      </div>
+    </section>
+
+    <!-- HINDI -->
+    <section class="language">
+      <h2>Hindi</h2>
+      <div class="artist-row">
+        <div class="artist-card" onclick="openArtist('Arijit Singh')"><img src="artists/hindi1.jpg"><p>Arijit Singh</p></div>
+        <div class="artist-card" onclick="openArtist('Shreya Ghoshal')"><img src="artists/hindi2.jpg"><p>Shreya Ghoshal</p></div>
+        <div class="artist-card" onclick="openArtist('Sonu Nigam')"><img src="artists/hindi5.jpg"><p>Sonu Nigam</p></div>
+        <div class="artist-card" onclick="openArtist('Udit Narayan')"><img src="artists/hindi7.jpg"><p>Udit Narayan</p></div>
+        <div class="artist-card" onclick="openArtist('Armaan Malik')"><img src="artists/hindi8.jpg"><p>Armaan Malik</p></div>
+        <div class="artist-card" onclick="openArtist('Yo Yo Honey Singh')"><img src="artists/hindi6.jpg"><p>Yo Yo Honey Singh</p></div>
+      </div>
+    </section>
+
+    <!-- KANNADA -->
+    <section class="language">
+      <h2>Kannada</h2>
+      <div class="artist-row">
+        <div class="artist-card" onclick="openArtist('Vijay Prakash')"><img src="artists/kannada1.jpg"><p>Vijay Prakash</p></div>
+        <div class="artist-card" onclick="openArtist('Sanjith Hegde')"><img src="artists/kannada2.jpg"><p>Sanjith Hegde</p></div>
+        <div class="artist-card" onclick="openArtist('Arjun Janya')"><img src="artists/kannada3.jpg"><p>Arjun Janya</p></div>
+        <div class="artist-card" onclick="openArtist('Chandan Shetty')"><img src="artists/kannada7.jpg"><p>Chandan Shetty</p></div>
+        <div class="artist-card" onclick="openArtist('S. P. Balasubrahmanyam')"><img src="artists/kannada9.jpg"><p>S. P. Balasubrahmanyam</p></div>
+      </div>
+    </section>
+
+    <!-- ENGLISH -->
+    <section class="language">
+      <h2>English</h2>
+      <div class="artist-row">
+        <div class="artist-card" onclick="openArtist('Justin Bieber')"><img src="artists/english1.jpg"><p>Justin Bieber</p></div>
+        <div class="artist-card" onclick="openArtist('Ed Sheeran')"><img src="artists/english3.jpg"><p>Ed Sheeran</p></div>
+        <div class="artist-card" onclick="openArtist('Ariana Grande')"><img src="artists/english5.jpg"><p>Ariana Grande</p></div>
+        <div class="artist-card" onclick="openArtist('Billie Eilish')"><img src="artists/english6.jpg"><p>Billie Eilish</p></div>
+        <div class="artist-card" onclick="openArtist('Selena Gomez')"><img src="artists/english7.jpg"><p>Selena Gomez</p></div>
+        <div class="artist-card" onclick="openArtist('Dua Lipa')"><img src="artists/english9.jpg"><p>Dua Lipa</p></div>
+
+      </div>
+    </section>
+
+    <!-- MIX -->
+    <section class="language">
+      <h2>Mix 🎧</h2>
+      <div class="mix-row">
+
+        <div class="mix-card" onclick="openMix('English Mix')">
+          <img src="mix/english.jpg">
+          <p>English Mix</p>
+        </div>
+
+        <div class="mix-card" onclick="openMix('Hindi Mix')">
+          <img src="mix/hindi.jpg">
+          <p>Hindi Mix</p>
+        </div>
+
+        <div class="mix-card" onclick="openMix('Tamil Mix')">
+          <img src="mix/tamil.jpg">
+          <p>Tamil Mix</p>
+        </div>
+
+        <div class="mix-card" onclick="openMix('Telugu Mix')">
+          <img src="mix/telugu.jpg">
+          <p>Telugu Mix</p>
+        </div>
+
+        <div class="mix-card" onclick="openMix('Kannada Mix')">
+          <img src="mix/kannada.jpg">
+          <p>Kannada Mix</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

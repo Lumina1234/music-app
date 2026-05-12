@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sound Mix — Profile</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <div class="box">
+
+    <h2 id="pTitle">Profile</h2>
+
+    <!-- IF NOT LOGGED → LOGIN/SIGN UP -->
+    <div id="authSection">
+      <input type="email" id="loginEmail" placeholder="Email" required>
+      <input type="password" id="loginPass" placeholder="Password" required>
+      <button onclick="login()">Login</button>
+      <p class="switch">Don't have an account? <span onclick="showSignup()">Sign Up</span></p>
+
+      <!-- SIGN UP -->
+      <div id="signupBox" style="display:none;">
+        <input type="text" id="signUser" placeholder="Username" required>
+        <input type="email" id="signEmail" placeholder="Email" required>
+        <input type="password" id="signPass" placeholder="Password" required>
+        <button onclick="signup()">Create Account</button>
+        <p class="switch">Already have an account? <span onclick="showLogin()">Login</span></p>
+      </div>
+    </div>
+
+    <!-- LOGGED-IN DASHBOARD -->
+<div id="profileSection" style="display:none;">
+  
+  <!-- NEW USERNAME BUTTON -->
+  <button id="usernameBtn"></button>
+
+  <h3>👤 Username: <span id="pUser"></span></h3>
+  <h3>📧 Email: <span id="pEmail"></span></h3>
+  <h3>⏳ Music Listening Time: <span id="pTime"></span></h3>
+
+  <button onclick="location.href='history.html'">🎧 View History</button>
+  <button onclick="logout()">🚪 Logout</button>
+</div>
+
+
+  <script src="profile.js"></script>
+</body>
+</html>
